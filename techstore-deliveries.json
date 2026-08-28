@@ -1,0 +1,121 @@
+[
+  {
+    "orderNumber": "ORD-1001",
+    "customerName": "Achraf El Mansouri",
+    "orderStatus": "Shipped",
+    "deliveryStatus": "In Transit",
+    "carrier": "DHL",
+    "trackingNumber": "TRK-458921",
+    "orderDate": "2026-08-25",
+    "estimatedDelivery": "2026-09-01",
+    "actualDeliveryDate": null,
+    "refundStatus": "Not Requested",
+    "items": [
+      {
+        "productName": "iPhone 16",
+        "sku": "IPHONE16-128",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "orderNumber": "ORD-1002",
+    "customerName": "Sara Benali",
+    "orderStatus": "Processing",
+    "deliveryStatus": "Preparing for Shipment",
+    "carrier": null,
+    "trackingNumber": null,
+    "orderDate": "2026-08-27",
+    "estimatedDelivery": "2026-09-04",
+    "actualDeliveryDate": null,
+    "refundStatus": "Not Requested",
+    "items": [
+      {
+        "productName": "Laptop Pro X",
+        "sku": "LPX-001",
+        "quantity": 1
+      },
+      {
+        "productName": "Wireless Mouse",
+        "sku": "WM-001",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "orderNumber": "ORD-1003",
+    "customerName": "Youssef Alaoui",
+    "orderStatus": "Completed",
+    "deliveryStatus": "Delivered",
+    "carrier": "Aramex",
+    "trackingNumber": "TRK-783410",
+    "orderDate": "2026-08-15",
+    "estimatedDelivery": "2026-08-22",
+    "actualDeliveryDate": "2026-08-21",
+    "refundStatus": "Not Requested",
+    "items": [
+      {
+        "productName": "Samsung Galaxy Tab",
+        "sku": "SGTAB-256",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "orderNumber": "ORD-1004",
+    "customerName": "Nadia Amrani",
+    "orderStatus": "Shipped",
+    "deliveryStatus": "Delayed",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK-992174",
+    "orderDate": "2026-08-20",
+    "estimatedDelivery": "2026-08-29",
+    "actualDeliveryDate": null,
+    "refundStatus": "Not Requested",
+    "items": [
+      {
+        "productName": "Sony WH-1000XM6 Headphones",
+        "sku": "SONY-XM6-BLK",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "orderNumber": "ORD-1005",
+    "customerName": "Omar Tazi",
+    "orderStatus": "Return Requested",
+    "deliveryStatus": "Delivered",
+    "carrier": "DHL",
+    "trackingNumber": "TRK-631205",
+    "orderDate": "2026-08-10",
+    "estimatedDelivery": "2026-08-17",
+    "actualDeliveryDate": "2026-08-16",
+    "refundStatus": "Pending",
+    "items": [
+      {
+        "productName": "4K Gaming Monitor",
+        "sku": "MON-4K-032",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "orderNumber": "ORD-1006",
+    "customerName": "Leila Idrissi",
+    "orderStatus": "Refunded",
+    "deliveryStatus": "Returned",
+    "carrier": "Aramex",
+    "trackingNumber": "TRK-340118",
+    "orderDate": "2026-08-05",
+    "estimatedDelivery": "2026-08-12",
+    "actualDeliveryDate": "2026-08-11",
+    "refundStatus": "Completed",
+    "items": [
+      {
+        "productName": "Smart Home Camera",
+        "sku": "CAM-SMART-02",
+        "quantity": 2
+      }
+    ]
+  }
+]
